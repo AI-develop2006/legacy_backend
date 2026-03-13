@@ -1,0 +1,15 @@
+# Environment Variables
+.env
+
+# Python specific
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Databases
+*.db
+*.sqlite3
+
+# OS specific
+.DS_Store
